@@ -43,14 +43,14 @@ console.log(num1 * num2);
 console.log(num1 / num2);
 
 
-let sum = Number(prompt("n sonini kiriting:"));
-let sum = 0;
+let sum1 = Number(prompt("n sonini kiriting:"));
+let sum2 = 0;
 
 for (let i = 1; i <= n; i++) {
-    sum += i;
+    sum2 += i;
 }
 
-console.log("Yig'indini:", sum)
+console.log("Yig'indini:", sum2)
 
 let n = Number(prompt("Son kiriting!"));
 
